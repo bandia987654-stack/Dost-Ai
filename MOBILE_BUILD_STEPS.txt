@@ -1,0 +1,26 @@
+MOBILE-ONLY CLOUD APK BUILD
+
+1. Download and extract this ZIP using the phone's Files app.
+2. Create a GitHub account (if needed), then create a NEW PUBLIC repository.
+3. In the repository choose Add file > Upload files.
+4. Upload the PROJECT CONTENTS (not the ZIP file itself). Make sure the
+   .github/workflows/android-apk.yml file and app/ folder are included.
+5. Commit the upload to the main branch.
+6. Open the repository's Actions tab. Select "Build Dost AI APK".
+7. Tap "Run workflow" if it has not started automatically.
+8. Wait for the run to finish successfully (green check).
+9. Open the run and download the artifact named DostAI-debug-apk.
+10. Extract the downloaded artifact ZIP; it contains app-debug.apk.
+11. Install the APK. Android may ask permission to install unknown apps
+    from your browser or Files app.
+
+IMPORTANT:
+- Keep the repository public only if you are comfortable making the source
+  code public. Do not upload passwords, API keys, private personal data or
+  signing keystores.
+- If GitHub mobile file upload cannot select nested folders, use a browser
+  in Desktop site mode or ask for help with the upload step.
+- This build produces a debug APK for testing, not a Play Store release.
+- The project is a starter: offline character chat is basic/rule-based.
+  Online generative AI and image generation are not connected yet.
+- The project has not yet been compiled or tested on an Oppo A83.
