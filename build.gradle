@@ -1,13 +1,3 @@
-plugins { id 'com.android.application' }
-
-android {
-    namespace 'com.dostai.full'
-    compileSdk 33
-    defaultConfig {
-        applicationId 'com.dostai.full'
-        minSdk 24
-        targetSdk 28
-        versionCode 2
-        versionName '1.1'
-    }
+plugins {
+    id 'com.android.application' version '7.4.2' apply false
 }
